@@ -1,5 +1,3 @@
-6/30/21 Standup
-
 ## **Nouh**
 #### - Learned Custom Objects, fields, relationships and junction objects
 #### - Worked on ERD
