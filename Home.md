@@ -2,3 +2,4 @@ Welcome to the Synergy Gearheads wiki!
 ## Links to Standups
 #### - [6/30/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/6-30-21)
 #### - [7/1/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*1*2021-Standup)
+#### - [7/2/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*2*21-Standup)
