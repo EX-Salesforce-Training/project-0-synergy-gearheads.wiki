@@ -14,6 +14,6 @@
 #### - Finished ERD and wants to start adding to the playground today
 #### - No roadblocks
 
-## **Endalkachew
+## **Endalkachew**
 #### - Finished ERD and wants to start adding to the playground today
 #### - No roadblocks
