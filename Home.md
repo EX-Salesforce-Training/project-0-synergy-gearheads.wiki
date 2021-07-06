@@ -3,3 +3,7 @@ Welcome to the Synergy Gearheads wiki!
 #### - [6/30/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/6-30-21)
 #### - [7/1/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*1*2021-Standup)
 #### - [7/2/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*2*21-Standup)
+#### - [7/6/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*6*21-Standup)
+
+## Links to Sprint Retrospective
+#### - [Sprint 1](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/Sprint-1-Retrospective)
