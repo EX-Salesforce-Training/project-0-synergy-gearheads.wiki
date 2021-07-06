@@ -1,5 +1,5 @@
 ## **What went well?**
-#### - Nouh
+#### - **Nouh**
 ####   - the Design portion of the project went well. The creation of objects and relationships
 ####   - Found it useful to redo all the exercises that we worked on during classes
 ####   - With the standups, he is getting better at talking and expressing himself to our team and during the QC
