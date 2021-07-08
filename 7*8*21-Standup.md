@@ -15,7 +15,7 @@
 #### - Didn't have time to finish the challenge in class, will attempt again after finishing the Trailhead exercises
 #### - No roadblocks
 
-## *Endalkachew**
+## **Endalkachew**
 #### - Started Apex yesterday
 #### - Learned about loops, variables, and operators, queries
 #### - Finished the github Trail, and was able to complete the Apex one as well
