@@ -8,6 +8,7 @@ Welcome to the Synergy Gearheads wiki!
 #### - [7/8/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*8*21-Standup)
 #### - [7/9/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*9*21)
 #### - [7/12/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*12*21-Standup)
+#### - [7/13/21](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/7*13*21-Standup)
 
 ## Links to Sprint Retrospective
 #### - [Week 1](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/Sprint-1-Retrospective)
