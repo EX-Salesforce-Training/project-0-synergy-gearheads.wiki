@@ -17,3 +17,4 @@ Welcome to the Synergy Gearheads wiki!
 ## Links to Sprint Retrospective
 #### - [Week 1](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/Sprint-1-Retrospective)
 #### - [Week 2](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/Sprint-Week-2-Retrospective)
+#### - [Week 3](https://github.com/EX-Salesforce-Training/project-0-synergy-gearheads/wiki/Week-3-Retrospective)
